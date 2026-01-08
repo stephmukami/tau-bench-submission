@@ -1,0 +1,22 @@
+BUILD
+domain.json -	Define the tasks and the "Golden" actions/responses.
+tools.py -	Code the actual logic of the tools the agent calls.
+environment.py -	Set up the initial database state.
+GymAgent -	The "Student" that will be trained.
+RL Algorithm -	The "Teacher" that uses the Gym API to grade the Student
+
+Competition Requirement	Your Implementation Component
+Abstract	Describe your new domain (e.g., "A benchmark for evaluating insurance claim agents under strict privacy policies").
+Public GitHub Repo	Your code containing the src/tau2/domains/ (the world) and evaluator.py (the judge).
+Baseline Purple Agent	A simple script that uses the Gym API to try and solve your tasks (proving the benchmark is "solvable").
+Docker Image	A container that "wraps" your environment so the judges can run it with one command: docker run your-green-agent.
+Scoring Criteria	Your reward logic (e.g., pass^k metric) that determines if the agent followed your domain rules.
+
+- start with baseline purple agent code, example of tasks.json
+- to start a domain tau2 domain <domain> after activating the virtual env source .venv/bin/activate
+
+IN SHORT:
+1.Domain - tasks,tools,policy etc
+2.Purple Agent
+3.Train 
+4.Submission requirement

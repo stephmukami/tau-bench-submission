@@ -37,7 +37,7 @@ async def launch_evaluation():
     task_config = {
         "domain": "mock",
         "task_ids": None,
-        "max_steps": 20,
+        "max_steps": 10,
         "user_llm": "openrouter/openai/gpt-4o",
         "user_llm_args": {"temperature": 0.0, "custom_llm_provider": "litellm_proxy"},
     }

@@ -24,7 +24,7 @@ You should use the following env configuration:
 {
   "domain": "retail",
   "task_ids": ["1"],
-  "max_steps": 100,
+  "max_steps": 10,
   "user_llm": "openai/gpt-4o",
   "user_llm_args": {
     "temperature": 0.0
